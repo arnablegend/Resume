@@ -1,0 +1,246 @@
+%-------------------------
+% Resume in Latex
+% Author : Arnab Mitra
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+
+\begin{center}
+    {\Huge \scshape Arnab Mitra} \\ \vspace{5pt}
+    \small  \href{mailto:xxx@yyy.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{xxx@yyy.com}} ~
+    \href{https://linkedin.com/in//xxx}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/xxx}}  ~
+    \href{https://github.com/xxx}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/xxx}}
+    \vspace{-4pt}
+\end{center}
+
+\small{\textbf{Compiler} and \textbf{systems} engineer with 8+ years’ experience building compilers and optimization frameworks for GPU, NPU, and PIM architectures. Experienced in working with cross functional teams across multiple geolocations.}
+\vspace{-8pt}
+%------RELEVANT COURSEWORK-------
+%\section{Relevant Coursework}
+%    %\resumeSubHeadingListStart
+%        \begin{multicols}{4}
+%            \begin{itemize}[itemsep=-5pt, parsep=3pt]
+%                \item\small Data Structures
+%                \item Software Methodology
+%                \item Algorithms Analysis
+%                \item Database Management
+%                \item Artificial Intelligence
+%                \item Internet Technology
+%                \item Systems Programming
+%                \item Computer Architecture
+%            \end{itemize}
+%        \end{multicols}
+%        \vspace*{2.0\multicolsep}
+    %\resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Samsung Semiconductor India Research}{March 2022 -- Present}
+      {Senior Staff Engineer}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{\textbf{LPDDR5X Memory Controller:} Co-developed the control path of a LPDDR5X memory controller using Systemverilog. Completely implemented the refresh handler and global scheduler. }
+        \resumeItem{\textbf{PIM Compiler:} Led a small team for the development of an offline pass-based compiler for Processing-In-Memory (PIM) hardware targeting different PIM architectures. The compiler achieved similar or better results than hand-optimized code.}
+        \resumeItem{\textbf{AutoTVM:} Designed an AutoTVM-based RL framework for automatic schedule optimization of algebraic workloads, improving kernel execution time via learned scheduling techniques.}
+      \resumeItemListEnd
+      \vspace{4pt}
+    \resumeSubheading
+      {Samsung Research India}{June 2017 -- February 2022}
+      {Lead Engineer}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{\textbf{PIM Assembler:} Built an assembler for HBM2-PIM device based on predefined operation and mnemonics.}
+        \resumeItem{\textbf{AXI-DMA:} Developed a device driver for AXI-DMA on an FPGA system.}
+        \resumeItem{\textbf{ML Framework:} Collaborated with team members to build Halide based ML framework to run CNNs and LSTMs on servers and mobile devices supporting both CPU(ARM and x86) and GPU.}
+        \resumeItem{\textbf{Docker scripts:} Automated docker images creation and container launches on multiple servers simultaneously which increased team efficiency}
+        \resumeItem{\textbf{Gem5 simulator:} Modified open source GCN3 Gem5 simulator to match timing characteristics of Vega 10 XT. Verified the performance using roofline mode generated from mixbench.}
+        \resumeItem{\textbf{NPU Compiler:} Developed a Caffe model parser and device allocator for NPU Compiler. Generated tflite from compiled code for NPU runtime. Collaborated with multiple teams across global boundaries.}
+        \vspace{4pt}
+    \resumeItemListEnd
+    \resumeSubheading
+      {Samsung Research India}{April 2016 -- May 2016}
+      {Engineer}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{\textbf{TIZEN OS Image Cropper:} Built an image cropper for the Tizen mobile OS using Tizen C SDK. Application supported rectangular and circular image cropping.}
+        \resumeItem{\textbf{Tizen OS Audio App:} Collaborated with team members to develop an audio player and audio recorder for the TIZEN mobile OS}
+        \vspace{8pt}
+    \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-20pt}
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in]
+    \small{
+      \item{\textbf{Languages}{: C++, Python, SystemVerilog, Mojo, OpenCL, CUDA, HIP}}
+      \vspace{-6pt}
+      \item{\textbf{Compiler frameworks}{: LLVM, MLIR, Halide, TVM}}
+      \vspace{-6pt}
+      \item{\textbf{Profilers}{: Simpleperf, perf, rocprofiler, P\_API}}
+      \vspace{-6pt}
+      \item{\textbf{Technologies}{: Gem5, Android toolchain, Andoid NDK, Verilator, CMake, Docker}}
+    }
+ \end{itemize}
+ \vspace{-12pt}
+
+%-----------PUBLICATIONS-----------
+\section{Publications}
+  \begin{itemize}[leftmargin=0.15in]
+    \small{
+      \item{\href{https://ieeexplore.ieee.org/document/9401141}{ \underline{An Automated Approach to Accelerate DNNs on Edge Devices}}, \emph{U.Chugh; A. Mitra, A. Deshwal, N.P. Swaroop, A. Saluja, S.Lee, J.Song}, \textbf{ISCAS 2021}}
+      \vspace{-5pt}
+      \item{\href{https://ieeexplore.ieee.org/document/9401783}{ \underline{Auto-tuning LSTMs for accelerated execution on edge}}, \emph{A. Saluja, A. Mitra, A. Deshwal, K. Madhu, U.Chugh, S.Lee, J.Song}, \textbf{ISCAS 2021}}
+    }
+  \end{itemize}
+ \vspace{-16pt}
+
+
+%
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Torn document reconstruction} $|$ \emph{Matlab}}{April 2015}
+          \resumeItemListStart
+            \resumeItem{Developed an application to reconstruct torn pages using features extracted by SURF algorithm. This project was part of a summer school conducted by CVPR department of Indian Statistical Institute, Kolkata.}
+          \resumeItemListEnd
+          \vspace{-15pt}
+    \resumeSubHeadingListEnd
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{University techology fest website} $|$ \emph{PHP, MySQL, HTML, CSS, JavaScript}}{2015 and 2016}
+          \resumeItemListStart
+            \resumeItem{Developed a PHP based dynamic website of our college techfest using Model-View-Control design framework.}
+          \resumeItemListEnd
+          %\vspace{-13pt}
+    \resumeSubHeadingListEnd
+%\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Jadavpur University}{Sep. 2017 -- May 2021}
+      {Bachelor of Engineering in Computer Science and Engineering, 8.00 CGPA}{Kolkata, India}
+  \resumeSubHeadingListEnd
+
+\end{document}
